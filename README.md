@@ -57,7 +57,7 @@ The final site promises the following:
 
 ## How the finished site is used
 
-1. Open [**index.html**](index.html) or the deployed site.
+1. Open [**index.html**](r2010-friendsofmmhp,com/index.html) or the deployed site.
 2. Use the left sidebar to scan recurring activities by weekday.
 3. Use the center calendar for the full calendar view.
 4. Use the featured-event cards to open event detail pages.
@@ -65,7 +65,7 @@ The final site promises the following:
 6. Use **Submit Event** for one-time featured events.
 7. Use **Contact Event Coordinator** for calendar, submission, or social-event questions.
 
-**Calendar coordinator shortcut (secret squirrel).** The home page includes a **low-visibility** image at the bottom ([**assets/images/stock-images/secret-squirrel.png**](assets/images/stock-images/secret-squirrel.png)) inside a link with class *secret-calendar-link* in [**index.html**](index.html). It opens Google Calendar’s web app for the shared calendar used in the embed (the same *eventcoordinator@friendsofmmhp.com* source as the center iframe—see the *href* on that anchor). Coordinators who are allowed to edit that calendar in Google can use this as a **quick path to update events** without cluttering the main layout with an obvious “admin” or “manager” control for everyone else.
+**Calendar coordinator shortcut (secret squirrel).** The home page includes a **low-visibility** image at the bottom ([**assets/images/stock-images/secret-squirrel.png**](assets/images/stock-images/secret-squirrel.png)) inside a link with class *secret-calendar-link* in [**index.html**](r2010-friendsofmmhp,com/index.html). It opens Google Calendar’s web app for the shared calendar used in the embed (the same *eventcoordinator@friendsofmmhp.com* source as the center iframe—see the *href* on that anchor). Coordinators who are allowed to edit that calendar in Google can use this as a **quick path to update events** without cluttering the main layout with an obvious “admin” or “manager” control for everyone else.
 
 **Security and expectations:** The shortcut is **not** a password and **does not** embed credentials in the site. It is deliberately **unadvertised** (presentation obscurity, not encryption) so casual visitors see a clean community page first. If someone finds the link anyway, they are only taken to **Google Calendar** in their browser—the same as following any calendar URL. **Who may edit** the park calendar is enforced by **Google account permissions** for that calendar; the static site does not grant edit rights by itself.
 
@@ -73,7 +73,7 @@ The final site promises the following:
 
 - **Source repository:** [github.com/JASYTIONLINE/mmpeventcalendar](https://github.com/JASYTIONLINE/mmpeventcalendar).
 - **Live site (GitHub Pages):** [https://jasytionline.github.io/mmpeventcalendar/index.html](https://jasytionline.github.io/mmpeventcalendar/index.html) — graded deployment.
-- **Local preview:** Clone the repo and open [**index.html**](index.html) from a **static HTTP server** rooted at the repository (many browsers restrict *file://* fetches for [**mmhp-master-data.json**](assets/data/json/mmhp-master-data.json)). For example: **npx serve .** from the repo root, then browse the URL the tool prints.
+- **Local preview:** Clone the repo and open [**index.html**](r2010-friendsofmmhp,com/index.html) from a **static HTTP server** rooted at the repository (many browsers restrict *file://* fetches for [**mmhp-master-data.json**](assets/data/json/mmhp-master-data.json)). For example: **npx serve .** from the repo root, then browse the URL the tool prints.
 - **Hosting note:** The site is published with **GitHub Pages** at the repository root so *assets/…* and *contents/…* paths resolve the same as locally under a static server.
 
 ## Project completion and quality assurance
@@ -139,7 +139,7 @@ mmpeventcalendar/
 
 | Path | Role |
 |------|------|
-| [index.html](index.html) | **Home:** shared chrome, embedded Google Calendar, featured regions, **three-column** layout (recurring sidebar, calendar column, short-horizon highlights). |
+| [index.html](r2010-friendsofmmhp,com/index.html) | **Home:** shared chrome, embedded Google Calendar, featured regions, **three-column** layout (recurring sidebar, calendar column, short-horizon highlights). |
 | [contents/](contents/) | **Operational** HTML plus **activity-flyer/** and **feature-events/** subtrees (see tree above). |
 | [contents/feature-events/](contents/feature-events/) | **Dated, one-off** featured-event landings (flyer-style layout; optional ICS and coordinator flows); bookme-style template and generated **YYYY-MM-DD-HHmm-** pages. |
 | [contents/activity-flyer/](contents/activity-flyer/) | **Recurring-activity** explainers (typical week pattern, not one night); optional **data-mmhp-activity-id** ties copy to **activities[]** in master JSON. Individual pages are linked below. |
